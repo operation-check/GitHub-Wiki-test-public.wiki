@@ -28,7 +28,6 @@
 - [[ jobs.<job_id>.secrets ]]
 - [[ jobs.<job_id>.secrets. ]]
 
-- [[ jobs.<job_id>.services ]]
 - [[ jobs.<job_id>.services.<service_id>.image ]]
 - [[ jobs.<job_id>.services.<service_id>.credentials ]]
 - [[ jobs.<job_id>.services.<service_id>.env ]]
@@ -38,4 +37,3 @@
 
 - [[ jobs.<job_id>.with.<input_id> ]]
 
-- [[ jobs.<job_id>.secrets.<secret_id> ]]

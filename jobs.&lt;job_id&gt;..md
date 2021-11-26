@@ -31,9 +31,7 @@
 
 
 
-- [[ jobs.<job_id>.strategy.matrix ]]
-- [[ jobs.<job_id>.strategy.fail-fast ]]
-- [[ jobs.<job_id>.strategy.max-parallel ]]
+
 
 - [[ jobs.<job_id>.container.image ]]
 - [[ jobs.<job_id>.container.credentials ]]

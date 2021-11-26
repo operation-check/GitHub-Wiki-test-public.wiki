@@ -5,3 +5,29 @@
 キーは、ワークフロー内のすべてのジョブに適用されるトップレベルのキーとしても、特定のジョブ内でも使用できます。
 特定のジョブ内にキーを追加すると、そのジョブ内でキーを使用するすべてのアクションおよび実行コマンドに、指定したアクセス権が付与されます。
 詳細については、以下 を参照してください。
+```
+permissions:
+  actions: read/ write/ none
+  checks: 
+  contents: 
+  deployments: 
+  id-token: 
+  descussions: 
+  packages: 
+  pull-requests: 
+  repository-projects: 
+  security-events: 
+  statuses: 
+```
+
+#### 例:
+この例では、ワークフロー内のすべてのジョブに適用されるパーミッションを設定しています。
+すべてのパーミッションに読み取り権限が与えられています。
+```
+name: "parmission setting"
+on: [ push ]
+  permissions: read-all
+jobs:
+```
+
+[[home]]へ戻る。

@@ -7,6 +7,14 @@
 同時実行グループで以前に保留されていたジョブやワークフローはキャンセルされます。
 同じ同時実行グループで現在実行中のジョブやワークフローもキャンセルするには、.NET を指定します。
 
-### 例
+### concurrency の使用例
+` concurrency: staging_environment `
+` concurrency: ci-${{ github.ref }} `
 
+```
+concurrency:
+  group: ${{ github.head_ref }}
+  cancel-in-progress: true
+```
 
+[[ on: ]]へ戻る。

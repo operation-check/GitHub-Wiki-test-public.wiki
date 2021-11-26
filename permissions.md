@@ -5,9 +5,11 @@
 キーは、ワークフロー内のすべてのジョブに適用されるトップレベルのキーとしても、特定のジョブ内でも使用できます。
 特定のジョブ内にキーを追加すると、そのジョブ内でキーを使用するすべてのアクションおよび実行コマンドに、指定したアクセス権が付与されます。
 詳細については、以下 を参照してください。
+
+### permission の種別
 ```
 permissions:
-  actions: read/ write/ none
+  actions: 全て read/ write/ none で設定。
   checks: 
   contents: 
   deployments: 

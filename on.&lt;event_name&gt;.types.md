@@ -8,11 +8,12 @@
 イベント `types` の配列を使用できます。
 各イベントとそのアクティビティタイプの詳細については、"ワークフローのトリガーとなるイベント https://docs.github.com/en/actions/learn-github-actions/events-that-trigger-workflows#webhook-events  "を参照してください。
 
-#### 例：たとえば、ブランチ保護ルールが`created`または `deleted`されたときにワークフローを実行することができます。
 ```
+# Trigger the workflow on release activity
 on:
-  branch_protection_rule:
-    types: [created,delated]
+  release:
+    # Only use the types keyword to narrow down the activity types that will trigger your workflow.
+    types: [published, created, edited]
 ```
 
 [[ on. ]]へ戻る。

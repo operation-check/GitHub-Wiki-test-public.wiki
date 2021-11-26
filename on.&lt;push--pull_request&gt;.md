@@ -73,4 +73,6 @@ on:
       - '!releases/**-alpha'
 ```
 
+- [[ on.<push/ pull_request>. ]]
+
 [[ on. ]]へ戻る。

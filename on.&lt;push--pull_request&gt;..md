@@ -63,4 +63,4 @@ GitHub では、変更されたファイルの一覧をプッシュの場合は�
 
 詳しくは、"プルリクエストでのブランチの比較について  https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-comparing-branches-in-pull-requests "をご覧ください。
 
-[[ on. ]]へ戻る。
+[[ on.&lt;push  pull_request&gt; ]]へ戻る。

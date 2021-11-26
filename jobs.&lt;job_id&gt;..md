@@ -28,18 +28,6 @@
 - [[ jobs.<job_id>.secrets ]]
 - [[ jobs.<job_id>.secrets. ]]
 
-
-
-
-
-
-- [[ jobs.<job_id>.container.image ]]
-- [[ jobs.<job_id>.container.credentials ]]
-- [[ jobs.<job_id>.container.env ]]
-- [[ jobs.<job_id>.container.ports ]]
-- [[ jobs.<job_id>.container.volumes ]]
-- [[ jobs.<job_id>.container.options ]]
-
 - [[ jobs.<job_id>.services ]]
 - [[ jobs.<job_id>.services.<service_id>.image ]]
 - [[ jobs.<job_id>.services.<service_id>.credentials ]]

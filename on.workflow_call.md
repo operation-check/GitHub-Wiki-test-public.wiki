@@ -4,3 +4,5 @@
 - [[ on.workflow_call.secrets ]]
 - [[ on.workflow_call.secrets.<secret_id> ]]
 - [[ on.workflow_call.secrets.<secret_id>.required ]]
+
+[[ .on ]]へ戻る。

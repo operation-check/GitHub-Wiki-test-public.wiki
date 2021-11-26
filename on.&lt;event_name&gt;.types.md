@@ -14,3 +14,5 @@ on:
   branch_protection_rule:
     types: [created,delated]
 ```
+
+[[ on. ]]へ戻る。

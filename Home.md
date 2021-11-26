@@ -1,5 +1,5 @@
 Welcome to the yamln wiki!
 
-[[name]]
+#### [[name:]]
 
-[[on]]
+#### [[on:]]

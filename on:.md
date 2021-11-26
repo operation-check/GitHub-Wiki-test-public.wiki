@@ -7,7 +7,6 @@
 - [[ permissions ]]
 - [[ env ]]
 - [[ defaults ]]
-- [[ defaults. ]]
 - [[ concurrency ]]
 - [[ jobs ]]
 

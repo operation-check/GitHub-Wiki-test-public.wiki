@@ -9,7 +9,7 @@
 #### permission の種別
 ```
 permissions:
-  actions: 全て read/ write/ none で設定。
+  actions: 
   checks: 
   contents: 
   deployments: 
@@ -20,6 +20,8 @@ permissions:
   repository-projects: 
   security-events: 
   statuses: 
+
+※全て read/ write/ none で設定。
 ```
 
 #### permission 使用例:

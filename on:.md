@@ -40,10 +40,6 @@ on:
 ```
 
 - [[ on. ]]
-- [[ permissions ]]
-- [[ env ]]
-- [[ defaults ]]
-- [[ concurrency ]]
-- [[ jobs ]]
+
 
 [[ ymlの記述ルール ]]へ戻る。

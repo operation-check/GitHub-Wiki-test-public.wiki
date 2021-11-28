@@ -46,4 +46,4 @@ on:
 - [[ concurrency ]]
 - [[ jobs ]]
 
-[[ home ]]へ戻る。
+[[ ymlの記述ルール ]]へ戻る。

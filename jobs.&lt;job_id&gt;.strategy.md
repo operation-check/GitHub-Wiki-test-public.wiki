@@ -8,4 +8,4 @@
 - [[ jobs.<job_id>.strategy.fail-fast ]]
 - [[ jobs.<job_id>.strategy.max-parallel ]]
 
-[[ jobs.<job_id>. ]]へ戻る。
+[[ jobs.&lt;job_id&gt;. ]]へ戻る。

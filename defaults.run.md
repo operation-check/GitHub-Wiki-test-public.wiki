@@ -14,4 +14,4 @@ defaults:
     working-directory: scripts
 ```
 
-[[ on: ]]へ戻る。
+[[ defaults ]]へ戻る。

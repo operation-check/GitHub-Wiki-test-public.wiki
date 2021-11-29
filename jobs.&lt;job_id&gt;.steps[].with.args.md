@@ -1,4 +1,4 @@
-### jobs.<job_id>.steps[].with.args
+### jobs.<job_id>.steps[*].with.args
 Dockerコンテナの入力を定義する文字列です。
 GitHub は、コンテナの起動時にこの args をコンテナの ENTRYPOINT に渡します。
 このパラメータでは、文字列の配列はサポートしていません。

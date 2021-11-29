@@ -20,7 +20,7 @@
 
 - [[ jobs.<job_id>.uses ]]
 - [[ jobs.<job_id>.with ]]
-- [[ jobs.<job_id>.with. ]]
+
 - [[ jobs.<job_id>.secrets ]]
 - [[ jobs.<job_id>.secrets. ]]
 

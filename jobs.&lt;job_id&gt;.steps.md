@@ -29,6 +29,7 @@ jobs:
           echo $MY_VAR $FIRST_NAME $MIDDLE_NAME $LAST_NAME.
 ```
 
+#### jobs.<job_id>.steps[*].
 - [[ jobs.<job_id>.steps[*].id ]]
 - [[ jobs.<job_id>.steps[*].if ]]
 - [[ jobs.<job_id>.steps[*].name ]]

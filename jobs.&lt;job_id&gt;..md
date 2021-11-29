@@ -9,7 +9,6 @@
 - [[ jobs.<job_id>.outputs ]]
 - [[ jobs.<job_id>.env ]]
 - [[ jobs.<job_id>.defaults ]]
-- [[ jobs.<job_id>.defaults. ]]
 - [[ jobs.<job_id>.if ]]
 - [[ jobs.<job_id>.steps ]]
 - [[ jobs.<job_id>.steps[*]. ]]

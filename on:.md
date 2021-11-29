@@ -39,7 +39,6 @@ on:
       - created
 ```
 
-- [[ on. ]]
 - [[ on.<event_name>.types ]]
 - [[ on.<push/ pull_request> ]]
 - [[ on.workflow_call. ]]

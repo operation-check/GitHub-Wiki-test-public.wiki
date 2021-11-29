@@ -2,7 +2,7 @@
 GitHub Action内でJobとして表示されます。
 GitHub Actionでは１つ或いは複数のJobでworkflowが実行されます。
 
-#### 記述例：jobs.<job_id>.nameの使用例を以下に示します。
+#### 記述例：jobs.<job_id>.nameの記述例を以下に示します。
 ```
 name: GitHub wiki 
 

@@ -1,5 +1,7 @@
 ### jobs.<job_id>.steps[*].name
 GitHubで表示するステップの名前。
+
+#### jobs.<job_id>.steps[*].name の使用例
 ```
 name: jobs.<job_id>.steps[*].name
 

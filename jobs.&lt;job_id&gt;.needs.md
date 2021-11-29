@@ -14,7 +14,7 @@ jobs:
     needs: [job1, job2]
 ```
 
-#### 例：
+#### 記述例：jobs.<job_id>.needs の記述例を以下に示します。
 
 ```
 name: GitHub wiki 
@@ -38,9 +38,8 @@ jobs:
     steps:
       - run: echo job2 run
 ```
+job1とjob2 が GitHub Action内でどのように表示されるかを以下に示します。
 
-
-
-
+<img width="238" alt="005" src="https://user-images.githubusercontent.com/85093305/143796304-e63e01c1-fc13-4399-9014-1417312cf2c7.PNG">
 
 [[ jobs.&lt;job_id&gt;. ]]へ戻る。

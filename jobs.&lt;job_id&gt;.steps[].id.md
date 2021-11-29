@@ -10,8 +10,8 @@
 steps コンテキストは、すでに実行中のジョブ内のステップに関する情報を含みます。
 |コンテキスト名|種類|説明|
 |---|---|---|
-|steps |オブジェクト|このコンテキストは、ジョブのステップごとに異なります。このコンテキストには、ジョブのあらゆるステップからアクセスできます。
-|steps.<step id>.outputs |オブジェクト|ステップに定義された出力のセット。 詳しい情報については、「GitHub Actions のメタデータ構文」を参照してください。
+|steps |object|このコンテキストは、ジョブのステップごとに異なります。このコンテキストには、ジョブのあらゆるステップからアクセスできます。
+|steps.<step id>.outputs |object|ステップに定義された出力のセット。 詳しい情報については、「GitHub Actions のメタデータ構文」を参照してください。
 |steps.<step id>.conclusion |string |continue-on-errorが適用された後に完了したステップの結果。 success、failure、cancelled、skippedのいずれかの値をとります。 continue-on-errorのステップが失敗すると、outcomeはfailureになりますが、最終的なconclusionはsuccessになります。
 |steps.<step id>.outcome |string |continue-on-errorが適用される前の完了したステップの結果。 success、failure、cancelled、skippedのいずれかの値をとります。 continue-on-errorのステップが失敗すると、outcomeはfailureになりますが、最終的なconclusionはsuccessになります。
 |steps.<step id>.outputs.<output name> |string |特定の出力の値。

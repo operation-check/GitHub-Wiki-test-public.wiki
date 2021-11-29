@@ -40,6 +40,10 @@ on:
 ```
 
 - [[ on. ]]
-
+- [[ on.<event_name>.types ]]
+- [[ on.<push/ pull_request> ]]
+- [[ on.workflow_call. ]]
+- [[ on.workflow_dispatch.inputs ]]
+- [[ on.schedule ]]
 
 [[ ymlの記述ルール ]]へ戻る。

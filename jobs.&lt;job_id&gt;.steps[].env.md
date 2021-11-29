@@ -1,4 +1,4 @@
-### jobs.<job_id>.steps[].env
+### jobs.<job_id>.steps[*].env
 ランナー環境で使用するステップの環境変数を設定します。
 また、ワークフロー全体またはジョブに対して環境変数を設定することもできます。
 詳細は、env https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions#env および [[jobs.<job_id>.env]] を参照してください。

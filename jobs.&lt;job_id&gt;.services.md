@@ -9,4 +9,4 @@
 - [[ jobs.<job_id>.services.<service_id>.volumes ]]
 - [[ jobs.<job_id>.services.<service_id>.options ]]
 
-[[  ]]へ戻る。
+[[ jobs.&lt;job_id&gt;. ]]へ戻る。

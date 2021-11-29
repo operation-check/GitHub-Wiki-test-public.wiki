@@ -17,4 +17,4 @@ concurrency:
   cancel-in-progress: true
 ```
 
-[[ on: ]]へ戻る。
+[[ ymlの記述ルール ]]へ戻る。

@@ -27,4 +27,4 @@
 - [[ jobs.<job_id>.secrets ]]
 - [[ jobs.<job_id>.secrets. ]]
 
-[[ jobs ]]へ戻る。
+[[ jobs.&lt;job_id&gt; ]]へ戻る。

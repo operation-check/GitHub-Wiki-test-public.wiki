@@ -40,6 +40,6 @@ jobs:
 ```
 job1とjob2 が GitHub Action内でどのように表示されるかを以下に示します。
 
-<img width="238" alt="005" src="https://user-images.githubusercontent.com/85093305/143796304-e63e01c1-fc13-4399-9014-1417312cf2c7.PNG">
+<img width="500" alt="005" src="https://user-images.githubusercontent.com/85093305/143796304-e63e01c1-fc13-4399-9014-1417312cf2c7.PNG">
 
 [[ jobs.&lt;job_id&gt;. ]]へ戻る。

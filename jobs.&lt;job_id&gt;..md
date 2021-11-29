@@ -11,7 +11,6 @@
 - [[ jobs.<job_id>.defaults ]]
 - [[ jobs.<job_id>.if ]]
 - [[ jobs.<job_id>.steps ]]
-- [[ jobs.<job_id>.steps[*]. ]]
 - [[ jobs.<job_id>.timeout-minutes ]]
 - [[ jobs.<job_id>.strategy ]]
 - [[ jobs.<job_id>.strategy. ]]

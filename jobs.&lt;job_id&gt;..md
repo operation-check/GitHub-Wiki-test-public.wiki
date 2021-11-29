@@ -13,7 +13,6 @@
 - [[ jobs.<job_id>.steps ]]
 - [[ jobs.<job_id>.timeout-minutes ]]
 - [[ jobs.<job_id>.strategy ]]
-- [[ jobs.<job_id>.strategy. ]]
 - [[ jobs.<job_id>.continue-on-error ]]
 - [[ jobs.<job_id>.container ]]
 - [[ jobs.<job_id>.container. ]]

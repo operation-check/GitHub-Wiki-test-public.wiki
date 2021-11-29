@@ -16,7 +16,7 @@ jobs:
     .....
 
 
- deploy:
+  deploy:
     runs-on: ubuntu-latest
     needs: build
     .....

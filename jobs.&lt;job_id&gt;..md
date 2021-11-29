@@ -17,7 +17,7 @@
 - [[ jobs.<job_id>.container ]]
 
 - [[ jobs.<job_id>.services ]]
-- [[ jobs.<job_id>.services. ]]
+
 - [[ jobs.<job_id>.uses ]]
 - [[ jobs.<job_id>.with ]]
 - [[ jobs.<job_id>.with. ]]

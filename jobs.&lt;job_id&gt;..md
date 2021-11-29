@@ -15,7 +15,7 @@
 - [[ jobs.<job_id>.strategy ]]
 - [[ jobs.<job_id>.continue-on-error ]]
 - [[ jobs.<job_id>.container ]]
-- [[ jobs.<job_id>.container. ]]
+
 - [[ jobs.<job_id>.services ]]
 - [[ jobs.<job_id>.services. ]]
 - [[ jobs.<job_id>.uses ]]

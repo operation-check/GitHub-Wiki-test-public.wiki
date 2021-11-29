@@ -11,4 +11,4 @@ enc:
   SERVER: production
 ```
 
-[[ on: ]]へ戻る。
+[[ ymlの記述ルール ]]へ戻る。

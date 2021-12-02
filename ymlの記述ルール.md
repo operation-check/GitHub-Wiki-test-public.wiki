@@ -11,7 +11,7 @@ GitHub Actionでの.ymlはワークフローの名前とトリガーとなるGit
 - [[ concurrency ]]　ワークフロー内で同時に実行を行うjobの設定
 - [[ jobs ]]　       ワークフローの実行部分の設定
 
-一般的なMarkDownの表記については" Markdown記法 https://www.markdown.jp/syntax/ "を参照してください。
+※一般的なMarkDownの表記については" Markdown記法 https://www.markdown.jp/syntax/ "を参照してください。
 - [[MarkDown記法]]　MarkDown記述ルール
 
 [[ GitHub Actions ]]へ戻る。

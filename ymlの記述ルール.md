@@ -12,6 +12,6 @@ GitHub Actionでの.ymlはワークフローの名前とトリガーとなるGit
 - [[ jobs ]]　       ワークフローの実行部分の設定
 
 ※一般的なMarkDownの表記については" Markdown記法 https://www.markdown.jp/syntax/ "を参照してください。
-- [[MarkDown記法]]　MarkDown記述ルール
+ [[MarkDown記法]]　MarkDown記述ルール
 
 [[ GitHub Actions ]]へ戻る。

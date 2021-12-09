@@ -15,4 +15,4 @@ on:
 トリガーされたワークフローは、`github.event.inputs` コンテキストで入力を受け取ります。
 詳細については、"Contexts. https://docs.github.com/en/actions/learn-github-actions/contexts#github-context " を参照してください。
 
-[[ on. ]]へ戻る。
+[[ on ]]へ戻る。

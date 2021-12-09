@@ -11,6 +11,6 @@ jobs:
   my_second_jop:
     name: my second job
 ```
-- [[ jobs.<job_id>. ]]
+- [[ jobs.<job_id>. ]]（続きあり）
 
 [[ jobs ]]へ戻る。

@@ -75,4 +75,4 @@ on:
 
 - [[ on.<push/ pull_request>. ]]
 
-[[ on. ]]へ戻る。
+[[ on ]]へ戻る。

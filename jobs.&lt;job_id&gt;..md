@@ -1,7 +1,7 @@
 ### jobs.<job_id>.
 
-- [[ jobs.<job_id>.name ]]
-- [[ jobs.<job_id>.needs ]]
+- [[ jobs.<job_id>.name ]]（続きあり）
+- [[ jobs.<job_id>.needs ]]（続きあり）
 - [[ jobs.<job_id>.runs-on ]]
 - [[ jobs.<job_id>.permissions ]]
 - [[ jobs.<job_id>.environment ]]

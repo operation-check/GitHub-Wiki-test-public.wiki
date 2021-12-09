@@ -29,3 +29,6 @@ jobs:
     steps:
       - run: echo ${{needs.job1.outputs.output1}} ${{needs.job1.outputs.output2}}
 ```
+
+
+[[ on.workflow_call.outputs ]]へ戻る。

@@ -7,7 +7,11 @@
 これは、`boolean`、`number`、または`string`のいずれかでなければなりません。
 - [[ on.workflow_call.outputs ]]
 - [[ on.workflow_call.secrets ]]
-- [[ on.workflow_call.secrets.<secret_id> ]]
-- [[ on.workflow_call.secrets.<secret_id>.required ]]
+-  on.workflow_call.secrets.<secret_id>
+
+シークレットに関連付ける文字列識別子。
+-  on.workflow_call.secrets.<secret_id>.required 
+
+シークレットが必要かどうかを指定する`boolean`です。
 
 [[ on ]]へ戻る。

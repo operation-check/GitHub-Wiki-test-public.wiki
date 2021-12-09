@@ -11,4 +11,4 @@ on:
 ```
 cron構文の詳細については、"ワークフローのトリガーとなるイベント https://docs.github.com/en/actions/learn-github-actions/events-that-trigger-workflows#scheduled-events  "を参照してください。
 
-[[ on. ]]へ戻る。
+[[ on ]]へ戻る。

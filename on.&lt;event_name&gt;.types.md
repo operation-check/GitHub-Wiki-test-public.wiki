@@ -16,4 +16,4 @@ on:
     types: [published, created, edited]
 ```
 
-[[ on: ]]へ戻る。
+[[ on ]]へ戻る。

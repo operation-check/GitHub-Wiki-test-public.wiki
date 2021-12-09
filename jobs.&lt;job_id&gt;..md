@@ -15,9 +15,9 @@
 - [[ jobs.<job_id>.strategy ]]（続きあり）
 - [[ jobs.<job_id>.continue-on-error ]]
 - [[ jobs.<job_id>.container ]]
-- [[ jobs.<job_id>.services ]]
+- [[ jobs.<job_id>.services ]]（続きあり）
 - [[ jobs.<job_id>.uses ]]
 - [[ jobs.<job_id>.with ]]
-- [[ jobs.<job_id>.secrets ]]
+- [[ jobs.<job_id>.secrets ]]（続きあり）
 
 [[ jobs.&lt;job_id&gt; ]]へ戻る。
